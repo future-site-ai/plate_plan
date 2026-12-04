@@ -6,7 +6,7 @@ services:
     container_name: plate_plan_app
     restart: unless-stopped
     ports:
-      - "1111:80"
+      - "127.0.0.1:1111:80"
     volumes:
       - .:/var/www/html
     environment:
